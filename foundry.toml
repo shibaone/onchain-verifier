@@ -1,0 +1,17 @@
+# Foundry configuration (optional - for Foundry users)
+# This project uses Hardhat by default, but Foundry tests can be added
+
+[profile.default]
+src = 'contracts'
+out = 'out'
+libs = ['node_modules']
+solc_version = '0.8.20'
+optimizer = true
+optimizer_runs = 200
+via_ir = false
+
+[profile.ci]
+fuzz = { runs = 5000 }
+invariant = { runs = 1000 }
+
+# See more config options at https://github.com/foundry-rs/foundry/tree/master/config
